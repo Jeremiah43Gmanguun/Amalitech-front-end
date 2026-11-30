@@ -176,4 +176,23 @@ video{
     height: 200px;
     object-fit: cover;
 }
+/* Fix for phone */
+* {
+    box-sizing: border-box;
+}
+img{
+    max-width: 100%;
+    height: auto;
+}
+@media(max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    nav, header, section, div {
+        width: 100% !important;
+            max-width: 100% !important;
+        flex-direction: column !important;
+        
+    }
+}
        
